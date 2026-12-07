@@ -1,1 +1,1 @@
-i7: Error de compilación en Qt para posicionamiento gps
+i7: Se suben ultmos erroes de gps para ubi. Vez 2
