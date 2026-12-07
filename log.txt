@@ -1,1 +1,155 @@
-:-1: error: ld.lld: error: undefined symbol: QmlCacheGeneratedCode::_0x5f__ModulosSensores_qml::aotBuiltFunctions
+
+I libprocessgroup: Created cgroup /sys/fs/cgroup/apps/uid_10538/pid_20872
+I Zygote  : Process 20872 created for org.unikode.runik
+I g.unikode.runik: Using generational CollectorTypeCC GC.
+D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+D nativeloader: Configuring clns-9 for other apk /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64:/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/org.unikode.runik
+V GraphicsEnvironment: Currently set values for:
+V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+V GraphicsEnvironment: org.unikode.runik is not listed in per-application setting
+V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+I Typeface: updateThemeFont new=Exo2-Regular;old=sans-serif;new=Exo2-Stacked;old=
+I DisplayManager: Choreographer implicitly registered for the refresh rate.
+D libMEOW : meow new tls: 0xb400007a78112090
+D libMEOW : meow reload base cfg path: na
+D libMEOW : meow reload overlay cfg path: na
+W QT      : qt_process_init() called
+E QT      : [QT]file does not exist
+W QT      : Support!!
+E QT      : [QT]file does not exist
+D libMEOW : applied 1 plugins for [org.unikode.runik]:
+D libMEOW :   plugin 1: [libMEOW_gift.so]:
+I HWUI    : setGrContext nullptr-->validptr
+D Qt JAVA : Not in debug mode! It is not allowed to use extra arguments in non-debug mode.
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libc++_shared.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6Core_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+I QtCore  : Start
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6Gui_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6Network_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6WebSockets_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6HttpServer_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6Concurrent_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6Multimedia_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D AudioSystem: onNewServiceWithAdapter: media.audio_flinger service obtained 0xb400007ab80d9680
+D AudioSystem: getService: IAudioFlingerService retrieved: 0xb4000079c8111310  IAudioFlinger cached: 0xb400007ab80d9680
+D AudioSystem: getClient: checking for service: 0xb400007ab80d9680
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6OpenGL_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6Qml_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6QmlModels_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6QmlWorkerScript_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6QmlMeta_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6Quick_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6Quick3DUtils_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6ShaderTools_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6Quick3DRuntimeRender_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6Quick3D_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6Sensors_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6Sql_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6TextToSpeech_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6Svg_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libavutil.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libswresample.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libavcodec.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6FFmpegStub-crypto_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6FFmpegStub-ssl_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libavformat.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libswscale.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6QuickTemplates2_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6QuickControls2Impl_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6QuickControls2_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6QuickLayouts_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6QuickControls2BasicStyleImpl_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6QuickControls2Basic_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6QuickControls2FusionStyleImpl_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6QuickControls2Fusion_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6QuickControls2ImagineStyleImpl_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6QuickControls2Imagine_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6QuickControls2MaterialStyleImpl_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6QuickControls2Material_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6QuickControls2UniversalStyleImpl_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6QuickControls2Universal_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6QuickControls2FluentWinUI3StyleImpl_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6QuickEffects_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6QuickShapes_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6QmlCore_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6MultimediaQuick_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6LabsFolderListModel_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6Widgets_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6LabsPlatform_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libQt6SensorsQuick_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libplugins_platforms_qtforandroid_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+I Qt      : Qt platform plugin started
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libplugins_multimedia_ffmpegmediaplugin_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libplugins_multimedia_androidmediaplugin_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libplugins_sensors_qtsensors_android_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libplugins_texttospeech_qttexttospeech_android_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libcrypto_3.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/libssl_3.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D nativeloader: Load /data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/lib/arm64/librunik_exec_arm64-v8a.so using class loader ns clns-9 (caller=/data/app/~~hTjYMEwnIa1skiqw5Xezkw==/org.unikode.runik-vQIt3FhYVPzyZlKicOzlQw==/base.apk): ok
+D CompatChangeReporter: Compat change id reported: 377864165; UID 10538; state: ENABLED
+I ContentCaptureHelper: Setting logging level to OFF
+W libbinder.ServiceManagerCppClient: Failed to get isDeclared for mapper/mediatek: Status(-1, EX_SECURITY): 'SELinux denied for service.'
+E Gralloc5: Failed to load mapper.mediatek.so
+I Choreographer: Skipped 38 frames!  The application may be doing too much work on its main thread.
+D VRI[QtActivity]: WindowInsets changed: 1220x2712 statusBars:[0,125,0,0] navigationBars:[0,0,0,120] mandatorySystemGestures:[0,155,0,120]
+D WindowOnBackDispatcher: isOnBackInvokedCallbackEnabled isLegacyBackEnabled=false
+D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda14@7b5caa1
+I HWUI    : Using FreeType backend (prop=Auto)
+D BufferQueueConsumer: [](id:518800000000,api:0,p:-1,c:20872) connect: controlledByApp=false
+D BLASTBufferQueue: [VRI[QtActivity]#0](f:0,a:0) constructor()
+D BLASTBufferQueue: [VRI[QtActivity]#0](f:0,a:0) update width=1220 height=2712 format=-1 mTransformHint=0
+I Surface : Creating surface for consumer VRI-org.unikode.runik/org.qtproject.qt.android.bindings.QtActivity#11062(BLAST Consumer)pid:20872 with slotExpansion=1 for 64 slots
+E g.unikode.runik: [perfctl] 20872 20872 FPSGO ver:7
+E g.unikode.runik: [perfctl] 1 1 1 0
+D Surface : [VRI-org.unikode.runik/org.qtproject.qt.android.bindings.QtActivity#11062(BLAST Consumer)pid:20872](id:0) Surface::connect
+D g.unikode.runik: Can't load libmbrainSDK
+D g.unikode.runik: initMbrain failed
+E HWUI    : fbcNotifySbeRescue error: undefined symbol: fbcNotifySbeRescue
+E HWUI    : fbcNotifyHintFrame error: undefined symbol: fbcNotifyHintFrame
+E HWUI    : updateSbeFeatureOption error: undefined symbol: updateSbeFeatureOption
+I GrallocExtra: gralloc_extra_query:is_SW3D 0
+D BLASTBufferQueue: [VRI[QtActivity]#0](f:0,a:1) acquireNextBufferLocked size=1220x2712 mFrameNumber=1 applyTransaction=true mTimestamp=106292937774335(auto) mPendingTransactions.size=0 graphicBufferId=89644557402112 transform=0
+D g.unikode.runik: Can't load libmbrainSDK
+D g.unikode.runik: initMbrain failed
+D libMEOW : meow new tls: 0xb400007a78182100
+D libMEOW : applied 1 plugins for [org.unikode.runik]:
+D libMEOW :   plugin 1: [libMEOW_gift.so]:
+D default : Runing  "Runik" ...
+D DesktopExperienceFlags: Toggle override initialized to: false
+I TextToSpeech: Sucessfully bound to com.google.android.tts
+D InsetsController: hide(ime())
+I ImeTracker: org.unikode.runik:ad1d2db3: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I TextToSpeech: Connected to TTS engine
+I TextToSpeech: Setting up the connection to TTS engine...
+D libMEOW : meow new tls: 0xb400007a782321b0
+D libMEOW : applied 1 plugins for [org.unikode.runik]:
+D libMEOW :   plugin 1: [libMEOW_gift.so]:
+D BufferQueueConsumer: [](id:518800000001,api:0,p:-1,c:20872) connect: controlledByApp=false
+D BLASTBufferQueue: [bae65e4 SurfaceView[org.unikode.runik/org.qtproject.qt.android.bindings.QtActivity]#1](f:0,a:0) constructor()
+D BLASTBufferQueue: [bae65e4 SurfaceView[org.unikode.runik/org.qtproject.qt.android.bindings.QtActivity]#1](f:0,a:0) update width=1220 height=2712 format=1 mTransformHint=0
+I Surface : Creating surface for consumer bae65e4 SurfaceView[org.unikode.runik/org.qtproject.qt.android.bindings.QtActivity](BLAST)#11070(BLAST Consumer)pid:20872 with slotExpansion=1 for 64 slots
+D Surface : [bae65e4 SurfaceView[org.unikode.runik/org.qtproject.qt.android.bindings.QtActivity](BLAST)#11070(BLAST Consumer)pid:20872](id:0) Surface::connect
+D Surface : [bae65e4 SurfaceView[org.unikode.runik/org.qtproject.qt.android.bindings.QtActivity](BLAST)#11070(BLAST Consumer)pid:20872](id:518800000001) Surface::disconnect
+E Surface : [bae65e4 SurfaceView[org.unikode.runik/org.qtproject.qt.android.bindings.QtActivity](BLAST)#11070(BLAST Consumer)pid:20872](id:518800000001) clearBuffersForDisconnectLocked: 1 buffers were freed while being dequeued!
+D Surface : [bae65e4 SurfaceView[org.unikode.runik/org.qtproject.qt.android.bindings.QtActivity](BLAST)#11070(BLAST Consumer)pid:20872-DISCONNECTED](id:0) Surface::connect
+D BLASTBufferQueue: [bae65e4 SurfaceView[org.unikode.runik/org.qtproject.qt.android.bindings.QtActivity]#1](f:0,a:1) acquireNextBufferLocked size=1220x2712 mFrameNumber=1 applyTransaction=true mTimestamp=106293824369104(auto) mPendingTransactions.size=0 graphicBufferId=89644557402120 transform=0
+D InsetsController: hide(ime())
+I ImeTracker: org.unikode.runik:256f4684: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false userId 0 displayId 0
+I ImeTracker: org.unikode.runik:256f4684: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+W qtMainLoopThrea: type=1400 audit(0.0:30072): avc:  denied  { ioctl } for  path="/data/data/org.unikode.runik/files/logo.png.PhMrUy" dev="dm-108" ino=270399 ioctlcmd=0x9409 scontext=u:r:untrusted_app_34:s0:c26,c258,c512,c768 tcontext=u:object_r:app_data_file:s0:c26,c258,c512,c768 tclass=file permissive=0 app=org.unikode.runik
+D VRI[QtActivity]: WindowInsets changed: 2712x1220 navigationBars:[120,0,0,0] mandatorySystemGestures:[120,125,0,0]
+D BLASTBufferQueue: [VRI[QtActivity]#0](f:0,a:4) update width=2712 height=1220 format=-3 mTransformHint=7
+D Surface : [VRI-org.unikode.runik/org.qtproject.qt.android.bindings.QtActivity#11062(BLAST Consumer)pid:20872](id:518800000000) Surface::disconnect
+D Surface : [VRI-org.unikode.runik/org.qtproject.qt.android.bindings.QtActivity#11062(BLAST Consumer)pid:20872-DISCONNECTED](id:0) Surface::connect
+D BLASTBufferQueue: [VRI[QtActivity]#0](f:0,a:5) producer disconnected before acquireNextBufferLocked
+D Surface : [bae65e4 SurfaceView[org.unikode.runik/org.qtproject.qt.android.bindings.QtActivity](BLAST)#11070(BLAST Consumer)pid:20872](id:518800000001) Surface::disconnect
+E Surface : [bae65e4 SurfaceView[org.unikode.runik/org.qtproject.qt.android.bindings.QtActivity](BLAST)#11070(BLAST Consumer)pid:20872](id:518800000001) clearBuffersForDisconnectLocked: 1 buffers were freed while being dequeued!
+D Surface : [bae65e4 SurfaceView[org.unikode.runik/org.qtproject.qt.android.bindings.QtActivity](BLAST)#11070(BLAST Consumer)pid:20872-DISCONNECTED](id:0) Surface::connect
+D BLASTBufferQueue: [bae65e4 SurfaceView[org.unikode.runik/org.qtproject.qt.android.bindings.QtActivity]#1](f:0,a:4) update width=2712 height=1220 format=1 mTransformHint=7
+D Surface : [bae65e4 SurfaceView[org.unikode.runik/org.qtproject.qt.android.bindings.QtActivity](BLAST)#11070(BLAST Consumer)pid:20872](id:518800000001) Surface::disconnect
+E Surface : [bae65e4 SurfaceView[org.unikode.runik/org.qtproject.qt.android.bindings.QtActivity](BLAST)#11070(BLAST Consumer)pid:20872](id:518800000001) clearBuffersForDisconnectLocked: 2 buffers were freed while being dequeued!
+D Surface : [bae65e4 SurfaceView[org.unikode.runik/org.qtproject.qt.android.bindings.QtActivity](BLAST)#11070(BLAST Consumer)pid:20872-DISCONNECTED](id:0) Surface::connect
+D VRI[QtActivity]: WindowInsets changed: statusBars:[0,70,0,0] mandatorySystemGestures:[120,70,0,0]
+D ProfileInstaller: Installing profile for org.unikode.runik
