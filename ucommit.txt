@@ -1,1 +1,1 @@
-i7: Se suben ultmos erroes de gps para ubi. Vez 3
+i7: Errores al compilar para 32bit
