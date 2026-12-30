@@ -1,0 +1,101 @@
+INSTRUCCIONES PARA CLAUDE EN LA PC DE RICARDO
+=============================================
+
+Fecha y hora: 30/12/2026 08:38 (hora de Argentina)
+Carpeta de trabajo: /home/ns/nsp
+Pedido por: Ricardo (nextsigner). Lo escribió Claude desde el chat.
+
+TAREA
+-----
+Compilar runik-swe-plugin (Swiss Ephemeris como plugin de Runik), subir las
+librerías a GitHub y dejar Runik listo para compilar la versión v1.12.30.0, que
+ya no lleva Swiss Ephemeris dentro del APK.
+
+ANTES DE EMPEZAR: CONSULTAR
+---------------------------
+No ejecutes nada que cambie archivos todavía. Primero:
+1. Decile a Ricardo la fecha y hora de esta tarea y contale en pocas palabras qué
+   se va a hacer (la TAREA y los pasos 1 a 4).
+2. Si la fecha no es de hoy, avisale que la tarea puede ser vieja o estar hecha.
+3. Preguntale: "¿Es esto lo que definitivamente querés realizar en la PC?"
+4. Esperá su respuesta. Si no dice claramente que sí, no hagas nada.
+
+REGLAS
+------
+- Respetá el orden: el APK nuevo no se publica antes que el plugin compilado. Si
+  no, Zool v6 y Zool 3D no abren en ese APK.
+- Si un comando falla, pará, mostrale el error a Ricardo y no sigas con el paso
+  siguiente.
+- No descartes cambios locales (nada de git reset --hard, git checkout . ni
+  git clean). Si git pull se queja, mostrale qué archivos son y preguntale.
+- No pidas ni escribas contraseñas, tampoco la de la firma del APK.
+
+PASO 1. Bajar y compilar el plugin (64 y 32 bits)
+-------------------------------------------------
+Si no existe la carpeta /home/ns/nsp/runik-swe-plugin:
+
+    cd /home/ns/nsp
+    git clone https://github.com/nextsigner/runik-swe-plugin
+
+Si ya existe:
+
+    cd /home/ns/nsp/runik-swe-plugin
+    git pull
+
+Después:
+
+    cd /home/ns/nsp/runik-swe-plugin
+    sh compilar.sh
+
+Si no encuentra Qt o el NDK, buscá dónde están y pasale las rutas (Qt tiene que
+ser 6.11.1, el mismo de Runik):
+
+    QT=/ruta/a/Qt/6.11.1 ANDROID_NDK_ROOT=/ruta/al/ndk sh compilar.sh
+
+Comprobá que existan los dos archivos, recién compilados:
+
+    ls -la lib/arm64-v8a/librunikswe.so lib/armeabi-v7a/librunikswe.so
+
+PASO 2. Subir el plugin compilado
+---------------------------------
+    cd /home/ns/nsp/runik-swe-plugin
+    git add lib
+    git commit -m "Plugin compilado 1.0.0"
+    git push
+
+PASO 3. Probarlo en el celular (lo hace Ricardo)
+------------------------------------------------
+Pedile a Ricardo que en Runik escriba demo-swe y toque Actualizar. Tiene que
+decir "¡Funciona! Plugin 1.0.0" y mostrar la posición de cada planeta. Si dice
+que usa la copia de la APK, el plugin no cargó: pedile el texto que aparece.
+Esperá a que confirme que anduvo antes de seguir con el paso 4.
+
+PASO 4. Preparar Runik v1.12.30.0
+---------------------------------
+    cd /home/ns/nsp/runik
+    git pull
+    cat VERSION
+
+VERSION tiene que decir v1.12.30.0 (o una posterior). Después hay que borrar la
+compilación anterior, porque ahí quedan efemérides viejas que irían al APK nuevo.
+Mostrale a Ricardo qué hay en la carpeta y borrala solo si dice que sí:
+
+    ls -la /home/ns/nsp/runik/build
+    rm -rf /home/ns/nsp/runik/build
+
+PASO 5. Compilar y publicar Runik (lo hace Ricardo)
+---------------------------------------------------
+Se compila en Qt Creator porque el APK va firmado con su contraseña. Recordale:
+1. Abrir runik.pro, ejecutar qmake y compilar en Release, con "Firmar paquete",
+   el kit de 64 bits y el de 32 bits. Cada uno con su misma firma de siempre.
+2. Cuando estén los dos, en una terminal:
+
+    cd /home/ns/nsp/runik
+    bash deploy_to_release.sh
+
+AL TERMINAR
+-----------
+Contale a Ricardo qué pasos quedaron hechos y cuáles faltan. Si algo falló y él
+quiere que lo vea el Claude del chat, guardá el error completo en log.txt del
+repositorio claudelog y subilo. Ese repositorio es público: antes revisá que no
+haya contraseñas ni claves.
