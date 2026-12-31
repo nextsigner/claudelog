@@ -1,18 +1,21 @@
 INSTRUCCIONES PARA CLAUDE EN LA PC DE RICARDO
 =============================================
 
-Fecha y hora: 30/12/2026 10:39 (hora de Argentina)
+Fecha y hora: 31/12/2026 12:10 (hora de Argentina)
 Carpeta de trabajo: /home/ns/nsp
 Pedido por: Ricardo (nextsigner). Lo escribió Claude desde el chat.
-Reemplaza a las instrucciones anteriores (runik-swe-plugin, que ya se compiló).
+Reemplaza a las instrucciones del 30/12/2026 10:39 (runik-stream-plugin 1.2.0 y
+Runik v1.12.30.1), que quedan en el historial de git de este repositorio.
 
 TAREA
 -----
-1. Compilar runik-stream-plugin 1.2.0, que ahora puede grabar solo la ventana de
-   la app, y subirlo.
-2. Dejar Runik listo para compilar la versión v1.12.30.1, que permite abrir una
-   ventana con lugar y tamaño en un escritorio (TV con Smart Connect).
-Las dos cosas las usa Zoolink: Ctrl+P y Ctrl+G en la TV.
+Que audio-mix, en runik-linux, grabe con el micrófono de un celular enchufado por
+USB, usando scrcpy. La PC donde se inicia runik-linux tiene rota la entrada de
+micrófono.
+1. Compilar para Linux runik-audio-record-plugin 1.15.0 y subirlo.
+2. Agregar a runik-linux los paquetes scrcpy y android-tools, y volver a armarlo.
+
+El código ya está subido. audio-mix no se compila: se actualiza solo desde GitHub.
 
 ANTES DE EMPEZAR: CONSULTAR
 ---------------------------
@@ -25,70 +28,103 @@ No ejecutes nada que cambie archivos todavía. Primero:
 
 REGLAS
 ------
-- Este código nuevo no se pudo compilar antes: puede haber errores. Si un comando
-  falla, pará y mostrale el error a Ricardo. Si el arreglo es chico y claro (un
-  include, un tipo), proponéselo y aplicalo solo si acepta. Si no, guardá el error
-  completo en log.txt (ver AL TERMINAR).
+- La parte de Qt y la de ALSA no se pudieron compilar antes: puede haber errores.
+  Si un comando falla, pará y mostrale el error a Ricardo. Si el arreglo es chico y
+  claro (un include, un tipo), proponéselo y aplicalo solo si acepta.
 - No descartes cambios locales (nada de git reset --hard, git checkout . ni
   git clean). Si git pull se queja, mostrale qué archivos son y preguntale.
-- No pidas ni escribas contraseñas, tampoco la de la firma del APK.
+- No escribas en ningún disco ni pendrive (dd, mkfs, instalar un arranque) sin que
+  Ricardo confirme cuál es. Mostrale antes la salida de lsblk.
+- No pidas ni escribas contraseñas.
 
-PASO 1. Compilar runik-stream-plugin (64 y 32 bits)
----------------------------------------------------
-Si no existe la carpeta /home/ns/nsp/runik-stream-plugin:
+CÓMO FUNCIONA
+-------------
+El plugin tiene su propio cliente de scrcpy (linux/aaudio/celular_usb.cpp). Busca el
+celular en /sys/bus/usb/devices, copia con adb el servidor que trae el paquete
+scrcpy (/usr/share/scrcpy/scrcpy-server), lo arranca con audio_source=
+mic-voice-recognition y audio_codec=raw, y lee el sonido por un puerto local. No
+abre la ventana de scrcpy. No hacen falta PulseAudio, PipeWire ni snd-aloop.
 
-    cd /home/ns/nsp
-    git clone https://github.com/nextsigner/runik-stream-plugin
+PASO 1. Ubicar runik-linux
+--------------------------
+Desde el chat no se conoce la carpeta donde se construyó. Buscala (el Alpine 3.24
+con el que se compiló el plugin el 30/12/2026, y la receta que arma el sistema) y
+confirmala con Ricardo antes de seguir:
 
-Si ya existe:
+    ls -la /home/ns/nsp
+    ls -d /home/ns/*runik* /home/ns/*/*runik*linux* 2>/dev/null
 
-    cd /home/ns/nsp/runik-stream-plugin
+PASO 2. Compilar el plugin (DENTRO de ese Alpine 3.24)
+------------------------------------------------------
+    cd /home/ns/nsp/runik-audio-record-plugin
     git pull
+    sh compilar_linux.sh
 
-Después:
+(Si la carpeta no existe: git clone https://github.com/nextsigner/runik-audio-record-plugin)
+Tiene que decir "version": "1.15.0" en plugin.json, y quedar recién compilado:
 
-    cd /home/ns/nsp/runik-stream-plugin
-    sh compilar.sh
-    ls -la lib/*/librunikstream.so
+    ls -la lib/linux-x86_64/librunikaudiorecord.so
+    strings lib/linux-x86_64/librunikaudiorecord.so | grep scrcpy-server
 
-Tienen que estar los dos archivos, recién compilados.
+Los .so de Android no hace falta compilarlos: ahí no cambia nada.
 
-PASO 2. Subir el plugin compilado
----------------------------------
-    git add lib
-    git commit -m "Plugin compilado 1.2.0"
+PASO 3. Subirlo
+---------------
+    git add lib/linux-x86_64
+    git commit -m "Plugin compilado 1.15.0 para Runik Linux"
     git push
 
-PASO 3. Preparar Runik v1.12.30.1
----------------------------------
-    cd /home/ns/nsp/runik
-    git pull
-    cat VERSION
+PASO 4. Sumar scrcpy a runik-linux
+----------------------------------
+Los dos paquetes están en el repositorio community de Alpine v3.24. Agregalos a la
+lista de paquetes de la receta de runik-linux, y no solo a mano al sistema ya
+armado. El equivalente es:
 
-VERSION tiene que decir v1.12.30.1 (o una posterior). Si la v1.12.30.0 no se llegó
-a compilar, en la carpeta build quedan efemérides viejas que irían al APK.
-Mostrale a Ricardo qué hay en la carpeta y borrala solo si dice que sí:
+    apk add scrcpy android-tools
 
-    ls -la /home/ns/nsp/runik/build
-    rm -rf /home/ns/nsp/runik/build
+Comprobá dentro del Alpine:
 
-PASO 4. Compilar y publicar Runik (lo hace Ricardo)
----------------------------------------------------
-Se compila en Qt Creator porque el APK va firmado con su contraseña. Recordale:
-1. Abrir runik.pro, ejecutar qmake y compilar en Release, con "Firmar paquete",
-   el kit de 64 bits y el de 32 bits. Cada uno con su misma firma de siempre.
-2. Conviene instalar y probar el APK en el celular antes de publicarlo.
-3. Para publicar, en una terminal:
+    scrcpy --version
+    ls -la /usr/share/scrcpy/scrcpy-server
+    adb version
 
-    cd /home/ns/nsp/runik
-    bash deploy_to_release.sh
+Si el servidor está en otro lugar, poné la ruta en la variable de entorno
+SCRCPY_SERVER_PATH del arranque de Runik.
 
-PASO 5. Probar (lo hace Ricardo)
---------------------------------
-1. En Runik, demo-stream con Actualizar. Cerrar Runik del todo y volver a abrirlo.
-2. Zoolink con Actualizar, en la TV: Ctrl+P tiene que abrir una ventana vertical a
-   la izquierda, y Ctrl+G grabar solo esa ventana.
-3. Mirar el video en Descargas: que no salga negro, ni cabeza abajo, ni cortado.
+Revisá además, en el sistema de runik-linux:
+- Permisos USB: el usuario con el que corre Runik tiene que poder leer y escribir en
+  /dev/bus/usb. Si es root, no hay que hacer nada. Si no, hace falta una regla para
+  el celular (udev o mdev, según lo que use el sistema).
+- La carpeta $HOME/.android de ese usuario tiene que conservarse al reiniciar, si el
+  sistema guarda datos. Si no, el celular pide permiso en cada inicio.
+- La interfaz de red "lo" tiene que estar levantada: adb usa 127.0.0.1.
+
+PASO 5. Volver a armar runik-linux
+----------------------------------
+Con la receta de siempre. Antes, contale a Ricardo qué comando vas a usar y dónde
+queda el resultado. Si hay que grabarlo en un pendrive o disco, ver REGLAS.
+
+PASO 6. Probar (lo hace Ricardo, en la PC con runik-linux)
+----------------------------------------------------------
+1. En el celular: Ajustes, Acerca del teléfono, tocar 7 veces Número de compilación.
+   Después, en Opciones de desarrollador, activar Depuración USB.
+2. Enchufarlo a la PC con un cable que pase datos.
+3. Abrir audio-mix con Actualizar. Si Runik ya había cargado el plugin anterior,
+   cerrar Runik y volver a abrirlo.
+4. Micrófono, Celular por USB. En el celular, aceptar el permiso y marcar Permitir
+   siempre. audio-mix tiene que decir "El micrófono del celular está listo".
+5. Grabar un clip corto y escucharlo.
+6. Medir la demora: con el celular al lado del parlante de la PC, grabar un pedazo
+   de pista con golpes marcados y comparar las dos ondas. Si queda siempre corrido lo
+   mismo, poner esos milisegundos en Ajustes de audio-mix.
+
+Si no conecta, en una terminal de runik-linux:
+
+    adb devices
+    scrcpy --no-video --no-window --audio-source=mic --audio-codec=raw
+
+"unauthorized" es que falta aceptar en el celular; "no permissions", el permiso de
+/dev/bus/usb; lista vacía, el cable o la Depuración USB.
 
 AL TERMINAR
 -----------
